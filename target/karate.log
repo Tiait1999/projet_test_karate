@@ -1,0 +1,1565 @@
+14:26:09.629 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @creebrand
+14:26:12.554 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:26:12.580 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:26:15.299 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:26:15.813 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:7
+* def slug = faker.slug().firstName()
+js failed:
+>>>>
+01: faker.slug().firstName()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (slug) on com.github.javafaker.Faker@5ff6c8b8 failed due to: Unknown identifier: slug
+- <js>.:program(Unnamed:1)
+
+classpath:examples/brans/brand.feature:7
+14:26:18.463 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+14:27:43.893 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @creebrand
+14:27:46.273 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:27:46.280 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781526466276
+14:27:46.305 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:27:49.253 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:27:49.695 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:7
+* def slug = faker.slug()
+js failed:
+>>>>
+01: faker.slug()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (slug) on com.github.javafaker.Faker@724c518e failed due to: Unknown identifier: slug
+- <js>.:program(Unnamed:1)
+
+classpath:examples/brans/brand.feature:7
+14:27:52.001 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+14:29:32.764 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @createobjet
+14:29:35.197 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:29:35.202 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781526575199
+14:29:35.227 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:29:38.819 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:29:40.556 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.restful-api.dev/objects
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 129
+1 > Host: api.restful-api.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"id":"7","name":"Apple MacBook Pro 16","data":{"year":2019,"price":1849.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB"}}
+
+14:29:41.430 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 868
+1 < 405
+1 < Date: Mon, 15 Jun 2026 12:29:38 GMT
+1 < Content-Type: application/json;charset=UTF-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Server: cloudflare
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Vary: Origin
+1 < Vary: Access-Control-Request-Method
+1 < Vary: Access-Control-Request-Headers
+1 < X-Content-Type-Options: nosniff
+1 < X-XSS-Protection: 1; mode=block
+1 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+1 < Pragma: no-cache
+1 < Expires: 0
+1 < X-Frame-Options: DENY
+1 < cf-cache-status: DYNAMIC
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=bFu89JExg7yWSHf0AznyOGKP9VjzTT%2BhJK0dim1guiYSAoEpetVhxeWdqCpZ078%2BkUxpCx015tBkwSrN0ugcr%2BuMN7hjv5siUBW42qzDZgopHkjb5vgrkwExB67devr2d2gduuwz"}]}
+1 < CF-RAY: a0c194d77c70763b-CDG
+1 < alt-svc: h3=":443"; ma=86400
+{"error":"You’ve reached the daily request limit for our public API (50 requests per 24 hours). Create a free account or sign in at https://restful-api.dev/sign-in to increase your limits and unlock advanced features"}
+
+14:29:41.446 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/tests/tests.feature:34
+Then status 200
+status code was: 405, expected: 200, response time in milliseconds: 868, url: https://api.restful-api.dev/objects, response: 
+{"error":"You’ve reached the daily request limit for our public API (50 requests per 24 hours). Create a free account or sign in at https://restful-api.dev/sign-in to increase your limits and unlock advanced features"}
+classpath:examples/tests/tests.feature:34
+14:29:44.013 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/tests/tests.feature
+14:35:42.485 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @createobjet
+14:35:45.124 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:35:45.135 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781526945132
+14:35:45.163 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:35:48.057 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:35:49.542 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.restful-api.dev/objects
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 129
+1 > Host: api.restful-api.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"id":"7","name":"Apple MacBook Pro 16","data":{"year":2019,"price":1849.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB"}}
+
+14:35:50.289 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 741
+1 < 405
+1 < Date: Mon, 15 Jun 2026 12:35:46 GMT
+1 < Content-Type: application/json;charset=UTF-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Server: cloudflare
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Vary: Origin
+1 < Vary: Access-Control-Request-Method
+1 < Vary: Access-Control-Request-Headers
+1 < X-Content-Type-Options: nosniff
+1 < X-XSS-Protection: 1; mode=block
+1 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+1 < Pragma: no-cache
+1 < Expires: 0
+1 < X-Frame-Options: DENY
+1 < cf-cache-status: DYNAMIC
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8rtwoUbMYQjbOt1muU20amS3GEg0D6cRFhW64urUf%2FRBHnYqJPiA8j%2BPCVH357F0LYyqeTEpJucH3QXTE274RmBQkMy6%2F9FphFPaxSCzhqorLQ5o1zu4roSQz1JSCWRAbJNRcmnC"}]}
+1 < CF-RAY: a0c19dd8ed759ae1-CDG
+1 < alt-svc: h3=":443"; ma=86400
+{"error":"You’ve reached the daily request limit for our public API (50 requests per 24 hours). Create a free account or sign in at https://restful-api.dev/sign-in to increase your limits and unlock advanced features"}
+
+14:35:50.300 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/tests/tests.feature:34
+Then status 200
+status code was: 405, expected: 200, response time in milliseconds: 741, url: https://api.restful-api.dev/objects, response: 
+{"error":"You’ve reached the daily request limit for our public API (50 requests per 24 hours). Create a free account or sign in at https://restful-api.dev/sign-in to increase your limits and unlock advanced features"}
+classpath:examples/tests/tests.feature:34
+14:35:52.403 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/tests/tests.feature
+14:38:50.560 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @getobject
+14:38:53.178 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:38:53.185 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781527133182
+14:38:53.202 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:38:56.292 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:38:57.073 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > GET https://api.restful-api.dev/objects/1
+1 > Host: api.restful-api.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+
+
+14:38:57.960 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 880
+1 < 405
+1 < Date: Mon, 15 Jun 2026 12:38:54 GMT
+1 < Content-Type: application/json;charset=UTF-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Server: cloudflare
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Vary: Origin
+1 < Vary: Access-Control-Request-Method
+1 < Vary: Access-Control-Request-Headers
+1 < X-Content-Type-Options: nosniff
+1 < X-XSS-Protection: 1; mode=block
+1 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+1 < Pragma: no-cache
+1 < Expires: 0
+1 < X-Frame-Options: DENY
+1 < cf-cache-status: DYNAMIC
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=QPSMYEh%2FpAnUZ3HNR6nQrAFDXrLKwHDPb6k5tstK7yfFIg338wZMguCYxKygadbkR9xvtkGbFIeaHyf1a2sz6zNwA9KDA6Gd7Hl2HdzPPmUI4v7YEKugVhXts5afauchyDwUpqdf"}]}
+1 < CF-RAY: a0c1a26d6c98f440-CDG
+1 < alt-svc: h3=":443"; ma=86400
+{"error":"You’ve reached the daily request limit for our public API (50 requests per 24 hours). Create a free account or sign in at https://restful-api.dev/sign-in to increase your limits and unlock advanced features"}
+
+14:38:57.974 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/tests/tests.feature:15
+Then status 200
+status code was: 405, expected: 200, response time in milliseconds: 880, url: https://api.restful-api.dev/objects/1, response: 
+{"error":"You’ve reached the daily request limit for our public API (50 requests per 24 hours). Create a free account or sign in at https://restful-api.dev/sign-in to increase your limits and unlock advanced features"}
+classpath:examples/tests/tests.feature:15
+14:38:59.990 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/tests/tests.feature
+14:44:47.562 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @creebrand
+14:44:49.867 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:44:49.875 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781527489871
+14:44:49.893 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:44:52.781 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:44:53.384 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:14
+* def slug = faker.name().firstname()
+js failed:
+>>>>
+01: faker.name().firstname()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (firstname) on com.github.javafaker.Name@342746d failed due to: Unknown identifier: firstname
+- <js>.:program(Unnamed:1)
+
+classpath:examples/brans/brand.feature:14
+14:44:55.804 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+14:45:59.113 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @creebrand
+14:46:01.989 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:46:01.996 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781527561993
+14:46:02.015 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:46:05.185 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:46:06.578 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/brands
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 40
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Salvador Kris","slug":"Floria"}
+
+14:46:07.244 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 660
+1 < 201
+1 < Date: Mon, 15 Jun 2026 12:46:03 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"name":"Salvador Kris","slug":"Floria","id":"01kv5n2kjqnq6hpje4ntysxytq"}
+
+14:46:07.329 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > PUT https://api.practicesoftwaretesting.com/brands/01kv5n2kjqnq6hpje4ntysxytq
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 40
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"name":"Salvador Kris","slug":"Floria"}
+
+14:46:07.451 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 121
+2 < 200
+2 < Date: Mon, 15 Jun 2026 12:46:04 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"success":true}
+
+14:46:09.960 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+14:49:45.596 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @creebrand
+14:49:47.729 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+14:49:47.736 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781527787733
+14:49:47.755 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+14:49:50.616 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+14:49:52.056 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/brands
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 45
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Gregoria Anderson","slug":"Jarrett"}
+
+14:49:52.589 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 528
+1 < 201
+1 < Date: Mon, 15 Jun 2026 12:49:49 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"name":"Gregoria Anderson","slug":"Jarrett","id":"01kv5n9fn59923qfs46yqfhftt"}
+
+14:49:52.704 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > PUT https://api.practicesoftwaretesting.com/brands/01kv5n9fn59923qfs46yqfhftt
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 43
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"name":"Gregoria Anderson","slug":"Micah"}
+
+14:49:52.838 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 133
+2 < 200
+2 < Date: Mon, 15 Jun 2026 12:49:49 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"success":true}
+
+14:49:55.306 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+15:12:21.966 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+15:12:25.028 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+15:12:25.034 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781529145030
+15:12:25.061 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+15:12:29.105 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+15:12:29.329 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:6
+* def email = faker.Internet().emailAddress()
+js failed:
+>>>>
+01: faker.Internet().emailAddress()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (Internet) on com.github.javafaker.Faker@6050b569 failed due to: Unknown identifier: Internet
+- <js>.:program(Unnamed:1)
+
+classpath:examples/brans/brand.feature:6
+15:12:31.724 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+15:13:18.230 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+15:13:20.454 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+15:13:20.462 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781529200458
+15:13:20.483 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+15:13:23.853 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+15:13:25.300 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 269
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"&JIUglf17KLA%k6","email":"sharice.fadel@hotmail.com"}
+
+15:13:26.044 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 737
+1 < 201
+1 < Date: Mon, 15 Jun 2026 13:13:22 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"sharice.fadel@hotmail.com","id":"01kv5pmkzskmbcqpswaxscz8q3","created_at":"2026-06-15 13:13:22","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+15:13:28.257 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+15:40:48.293 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+15:40:51.555 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+15:40:51.562 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781530851558
+15:40:51.578 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+15:40:54.306 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+15:40:55.841 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 263
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"254*@4HyTSKd$","email":"toby.sawayn@yahoo.com"}
+
+15:40:56.576 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 731
+1 < 201
+1 < Date: Mon, 15 Jun 2026 13:40:53 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"toby.sawayn@yahoo.com","id":"01kv5r6zvmb7vjmxca34z4tr3d","created_at":"2026-06-15 13:40:53","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+15:40:56.589 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(email_fak)",
+"password": "#(password_fak)"
+}
+15:40:56.597 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 69
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"vincenzo.sporer@gmail.com","password":"8lfm1x&s4FR9u2O#CY"}
+
+15:40:56.722 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 122
+2 < 401
+2 < Date: Mon, 15 Jun 2026 13:40:53 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Transfer-Encoding: chunked
+2 < Content-Type: application/json
+{"error":"Unauthorized"}
+
+15:40:56.725 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:89
+Then status 200
+status code was: 401, expected: 200, response time in milliseconds: 122, url: https://api.practicesoftwaretesting.com/users/login, response: 
+{"error":"Unauthorized"}
+classpath:examples/brans/brand.feature:89
+15:40:59.170 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+15:50:12.732 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+15:50:15.680 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+15:50:15.688 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781531415683
+15:50:15.719 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+15:50:20.389 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+15:50:22.193 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 266
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"u&H69C8jMt%p","email":"norman.waters@hotmail.com"}
+
+15:50:23.024 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 824
+1 < 201
+1 < Date: Mon, 15 Jun 2026 13:50:19 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"norman.waters@hotmail.com","id":"01kv5rr90pzghe28ja3f1fnyyg","created_at":"2026-06-15 13:50:19","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+15:50:23.031 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+15:50:23.038 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 63
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"norman.waters@hotmail.com","password":"u&H69C8jMt%p"}
+
+15:50:23.249 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 210
+2 < 200
+2 < Date: Mon, 15 Jun 2026 13:50:19 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzE0MTksImV4cCI6MTc4MTUzMTcxOSwibmJmIjoxNzgxNTMxNDE5LCJqdGkiOiJPRmhNVE9hWTF3ZVdYVWFKIiwic3ViIjoiMDFrdjVycjkwcHpnaGUyOGphM2YxZm55eWciLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.jpnbOZ9IwJqb69c1bBgzXYIcD2g_aSpl1IeN83qAAOk","token_type":"bearer","expires_in":300}
+
+15:50:23.277 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzE0MTksImV4cCI6MTc4MTUzMTcxOSwibmJmIjoxNzgxNTMxNDE5LCJqdGkiOiJPRmhNVE9hWTF3ZVdYVWFKIiwic3ViIjoiMDFrdjVycjkwcHpnaGUyOGphM2YxZm55eWciLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.jpnbOZ9IwJqb69c1bBgzXYIcD2g_aSpl1IeN83qAAOk
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 112
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"u&H69C8jMt%p","new_password":"1f4q6Db2YPaqG!","new_password_confirmation":"1f4q6Db2YPaqG!"}
+
+15:50:23.695 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 417
+3 < 200
+3 < Date: Mon, 15 Jun 2026 13:50:20 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+15:50:26.157 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:06:12.406 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:06:15.349 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:06:15.359 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781532375354
+16:06:15.385 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:06:18.480 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:06:20.301 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 272
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"FVc5X4Xb5eH#DO9W","email":"natasha.wilderman@yahoo.com"}
+
+16:06:20.997 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 691
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:06:17 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"natasha.wilderman@yahoo.com","id":"01kv5snghzdq15b86wg7knzxgv","created_at":"2026-06-15 14:06:17","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:06:21.005 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:06:21.013 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 69
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"natasha.wilderman@yahoo.com","password":"FVc5X4Xb5eH#DO9W"}
+
+16:06:21.244 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 229
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:06:17 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzIzNzcsImV4cCI6MTc4MTUzMjY3NywibmJmIjoxNzgxNTMyMzc3LCJqdGkiOiJNb0pHS3ZMSmduVGtubEY2Iiwic3ViIjoiMDFrdjVzbmdoemRxMTViODZ3Zzdrbnp4Z3YiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.xjscAsgivPL0LZTHs3-niPCspGfSA4J3oFu9UMTWWPY","token_type":"bearer","expires_in":300}
+
+16:06:21.270 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzIzNzcsImV4cCI6MTc4MTUzMjY3NywibmJmIjoxNzgxNTMyMzc3LCJqdGkiOiJNb0pHS3ZMSmduVGtubEY2Iiwic3ViIjoiMDFrdjVzbmdoemRxMTViODZ3Zzdrbnp4Z3YiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.xjscAsgivPL0LZTHs3-niPCspGfSA4J3oFu9UMTWWPY
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 108
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"FVc5X4Xb5eH#DO9W","new_password":"9RqX#w@dM6","new_password_confirmation":"9RqX#w@dM6"}
+
+16:06:21.657 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 386
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:06:18 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:06:21.662 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:06:21.781 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 118
+4 < 401
+4 < Date: Mon, 15 Jun 2026 14:06:18 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Transfer-Encoding: chunked
+4 < Content-Type: application/json
+{"message":"Unauthorized"}
+
+16:06:21.784 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:107
+Then status 200
+status code was: 401, expected: 200, response time in milliseconds: 118, url: https://api.practicesoftwaretesting.com/users/logout, response: 
+{"message":"Unauthorized"}
+classpath:examples/brans/brand.feature:107
+16:06:26.353 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:12:02.433 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:12:05.278 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:12:05.286 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781532725282
+16:12:05.304 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:12:08.148 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:12:09.911 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 274
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"ad5SZQwaVuLQWFMJOK7","email":"elvira.oconner@hotmail.com"}
+
+16:12:10.445 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 528
+1 < 422
+1 < Date: Mon, 15 Jun 2026 14:12:07 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"password":["The password field must contain at least one symbol."]}
+
+16:12:10.450 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:75
+Then status 201
+status code was: 422, expected: 201, response time in milliseconds: 528, url: https://api.practicesoftwaretesting.com/users/register, response: 
+{"password":["The password field must contain at least one symbol."]}
+classpath:examples/brans/brand.feature:75
+16:12:13.032 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:13:30.536 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:13:33.203 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:13:33.209 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781532813205
+16:13:33.239 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:13:36.305 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:13:37.745 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 268
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"5m*#hHT5U39U@Tqt@A1","email":"keri.ohara@gmail.com"}
+
+16:13:38.634 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 884
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:13:35 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"keri.ohara@gmail.com","id":"01kv5t2vxbcyysn1w1kdqh63e4","created_at":"2026-06-15 14:13:35","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:13:38.640 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:13:38.648 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 65
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"keri.ohara@gmail.com","password":"5m*#hHT5U39U@Tqt@A1"}
+
+16:13:38.870 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 222
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:13:35 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzI4MTUsImV4cCI6MTc4MTUzMzExNSwibmJmIjoxNzgxNTMyODE1LCJqdGkiOiJTVjVubUJTNWpBMHNvME9zIiwic3ViIjoiMDFrdjV0MnZ4YmN5eXNuMXcxa2RxaDYzZTQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.GYMZt8LHfoBXobz7oXrb6uWOh4bolkDSPW9SFhFGNpk","token_type":"bearer","expires_in":300}
+
+16:13:38.882 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzI4MTUsImV4cCI6MTc4MTUzMzExNSwibmJmIjoxNzgxNTMyODE1LCJqdGkiOiJTVjVubUJTNWpBMHNvME9zIiwic3ViIjoiMDFrdjV0MnZ4YmN5eXNuMXcxa2RxaDYzZTQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.GYMZt8LHfoBXobz7oXrb6uWOh4bolkDSPW9SFhFGNpk
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 129
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"5m*#hHT5U39U@Tqt@A1","new_password":"Tm4t84rSxSV&Xugi@Z3","new_password_confirmation":"Tm4t84rSxSV&Xugi@Z3"}
+
+16:13:39.286 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 404
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:13:35 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:13:39.292 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzI4MTUsImV4cCI6MTc4MTUzMzExNSwibmJmIjoxNzgxNTMyODE1LCJqdGkiOiJTVjVubUJTNWpBMHNvME9zIiwic3ViIjoiMDFrdjV0MnZ4YmN5eXNuMXcxa2RxaDYzZTQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.GYMZt8LHfoBXobz7oXrb6uWOh4bolkDSPW9SFhFGNpk
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:13:39.440 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 147
+4 < 200
+4 < Date: Mon, 15 Jun 2026 14:13:36 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+16:13:39.473 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 65
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"keri.ohara@gmail.com","password":"Tm4t84rSxSV&Xugi@Z3"}
+
+16:13:39.611 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 137
+5 < 404
+5 < Date: Mon, 15 Jun 2026 14:13:36 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Transfer-Encoding: chunked
+5 < Content-Type: application/json
+{"message":"Resource not found"}
+
+16:13:39.614 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:122
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 137, url: https://api.practicesoftwaretesting.com, response: 
+{"message":"Resource not found"}
+classpath:examples/brans/brand.feature:122
+16:13:42.448 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:17:51.060 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:17:53.258 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:17:53.264 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781533073261
+16:17:53.285 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:17:56.920 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:17:58.821 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 272
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"$pZqWzH#Sh!JJ@A1","email":"willie.nikolaus@hotmail.com"}
+
+16:17:59.657 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 830
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:17:56 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"willie.nikolaus@hotmail.com","id":"01kv5tatv0zx6k6d2s7cdasswj","created_at":"2026-06-15 14:17:56","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:17:59.663 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:17:59.671 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 69
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"willie.nikolaus@hotmail.com","password":"$pZqWzH#Sh!JJ@A1"}
+
+16:17:59.874 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 203
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:17:56 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMwNzYsImV4cCI6MTc4MTUzMzM3NiwibmJmIjoxNzgxNTMzMDc2LCJqdGkiOiIxak5oRk13SEZ2U3hZUFBjIiwic3ViIjoiMDFrdjV0YXR2MHp4Nms2ZDJzN2NkYXNzd2oiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.NLVnSB6I7baz1VPuGBaVp4Oxs4cM3w7YvZN3dX6GUlI","token_type":"bearer","expires_in":300}
+
+16:17:59.886 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMwNzYsImV4cCI6MTc4MTUzMzM3NiwibmJmIjoxNzgxNTMzMDc2LCJqdGkiOiIxak5oRk13SEZ2U3hZUFBjIiwic3ViIjoiMDFrdjV0YXR2MHp4Nms2ZDJzN2NkYXNzd2oiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.NLVnSB6I7baz1VPuGBaVp4Oxs4cM3w7YvZN3dX6GUlI
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 118
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"$pZqWzH#Sh!JJ@A1","new_password":"Xt08k1uw$6Fs@Z3","new_password_confirmation":"Xt08k1uw$6Fs@Z3"}
+
+16:18:00.297 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 410
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:17:56 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:18:00.304 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMwNzYsImV4cCI6MTc4MTUzMzM3NiwibmJmIjoxNzgxNTMzMDc2LCJqdGkiOiIxak5oRk13SEZ2U3hZUFBjIiwic3ViIjoiMDFrdjV0YXR2MHp4Nms2ZDJzN2NkYXNzd2oiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.NLVnSB6I7baz1VPuGBaVp4Oxs4cM3w7YvZN3dX6GUlI
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:18:00.408 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 103
+4 < 200
+4 < Date: Mon, 15 Jun 2026 14:17:57 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+16:18:00.453 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com/users/login
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 68
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"willie.nikolaus@hotmail.com","password":"Xt08k1uw$6Fs@Z3"}
+
+16:18:00.675 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 218
+5 < 200
+5 < Date: Mon, 15 Jun 2026 14:17:57 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Vary: Accept-Encoding
+5 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMwNzcsImV4cCI6MTc4MTUzMzM3NywibmJmIjoxNzgxNTMzMDc3LCJqdGkiOiJIRUFkdE82Z2dEb3FqS3VWIiwic3ViIjoiMDFrdjV0YXR2MHp4Nms2ZDJzN2NkYXNzd2oiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.wQPO9i7HTfImapsHPSdlGKYvNsvPzmZZEFJ799YlE1A","token_type":"bearer","expires_in":300}
+
+16:18:00.678 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:124
+* token = response.access_token
+no step-definition method match found for: token = response.access_token
+classpath:examples/brans/brand.feature:124
+16:18:03.119 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:19:05.398 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:19:08.350 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:19:08.356 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781533148352
+16:19:08.376 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:19:11.648 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:19:13.771 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 274
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"#yn94C7EMp4R&@A1","email":"claretha.mclaughlin@gmail.com"}
+
+16:19:14.632 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 855
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:19:11 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"claretha.mclaughlin@gmail.com","id":"01kv5td421z3y5z9g5rba6a09d","created_at":"2026-06-15 14:19:11","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:19:14.637 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:19:14.647 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 71
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"claretha.mclaughlin@gmail.com","password":"#yn94C7EMp4R&@A1"}
+
+16:19:14.910 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 261
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:19:11 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMxNTEsImV4cCI6MTc4MTUzMzQ1MSwibmJmIjoxNzgxNTMzMTUxLCJqdGkiOiJHRTc0eE9mSXJEam4zU2hmIiwic3ViIjoiMDFrdjV0ZDQyMXozeTV6OWc1cmJhNmEwOWQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.nhmoureOxsnOfd5umO0sXkyqRz9ZPYlbwB3nWEPAZaE","token_type":"bearer","expires_in":300}
+
+16:19:14.926 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMxNTEsImV4cCI6MTc4MTUzMzQ1MSwibmJmIjoxNzgxNTMzMTUxLCJqdGkiOiJHRTc0eE9mSXJEam4zU2hmIiwic3ViIjoiMDFrdjV0ZDQyMXozeTV6OWc1cmJhNmEwOWQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.nhmoureOxsnOfd5umO0sXkyqRz9ZPYlbwB3nWEPAZaE
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 132
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"#yn94C7EMp4R&@A1","new_password":"T0RGo18e$*sHWXio@jT@Z3","new_password_confirmation":"T0RGo18e$*sHWXio@jT@Z3"}
+
+16:19:15.322 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 395
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:19:12 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:19:15.327 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMxNTEsImV4cCI6MTc4MTUzMzQ1MSwibmJmIjoxNzgxNTMzMTUxLCJqdGkiOiJHRTc0eE9mSXJEam4zU2hmIiwic3ViIjoiMDFrdjV0ZDQyMXozeTV6OWc1cmJhNmEwOWQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.nhmoureOxsnOfd5umO0sXkyqRz9ZPYlbwB3nWEPAZaE
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:19:15.481 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 153
+4 < 200
+4 < Date: Mon, 15 Jun 2026 14:19:12 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+16:19:15.510 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com/users/login
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 77
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"claretha.mclaughlin@gmail.com","password":"T0RGo18e$*sHWXio@jT@Z3"}
+
+16:19:15.728 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 216
+5 < 200
+5 < Date: Mon, 15 Jun 2026 14:19:12 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Vary: Accept-Encoding
+5 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMxNTIsImV4cCI6MTc4MTUzMzQ1MiwibmJmIjoxNzgxNTMzMTUyLCJqdGkiOiI2OUd4RGQxWDlwWGhXa3cxIiwic3ViIjoiMDFrdjV0ZDQyMXozeTV6OWc1cmJhNmEwOWQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.SRWVx_p0-PSv_5K2xg_Bua3wJHrAuViHhJj_8BNr8J4","token_type":"bearer","expires_in":300}
+
+16:19:15.731 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:124
+And token = response.access_token
+no step-definition method match found for: token = response.access_token
+classpath:examples/brans/brand.feature:124
+16:19:18.647 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:20:10.638 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:20:13.156 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:20:13.164 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781533213159
+16:20:13.182 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:20:16.391 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:20:18.087 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 270
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"AaI#oHEEtx7i3M@A1","email":"george.wyman@hotmail.com"}
+
+16:20:18.834 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 741
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:20:15 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"george.wyman@hotmail.com","id":"01kv5tf2r6s05hhca7mrwswyg2","created_at":"2026-06-15 14:20:15","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:20:18.841 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:20:18.852 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 67
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"george.wyman@hotmail.com","password":"AaI#oHEEtx7i3M@A1"}
+
+16:20:19.065 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 212
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:20:15 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMyMTUsImV4cCI6MTc4MTUzMzUxNSwibmJmIjoxNzgxNTMzMjE1LCJqdGkiOiJOWlVHaUdJSTd0d1ZHdW9YIiwic3ViIjoiMDFrdjV0ZjJyNnMwNWhoY2E3bXJ3c3d5ZzIiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.P0vqM-ISzZGk_rCSua0n4i-GqGGFuhpGrAKELi_3BMk","token_type":"bearer","expires_in":300}
+
+16:20:19.078 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMyMTUsImV4cCI6MTc4MTUzMzUxNSwibmJmIjoxNzgxNTMzMjE1LCJqdGkiOiJOWlVHaUdJSTd0d1ZHdW9YIiwic3ViIjoiMDFrdjV0ZjJyNnMwNWhoY2E3bXJ3c3d5ZzIiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.P0vqM-ISzZGk_rCSua0n4i-GqGGFuhpGrAKELi_3BMk
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 133
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"AaI#oHEEtx7i3M@A1","new_password":"7YX4S887Hoq9a605ypS@Z3","new_password_confirmation":"7YX4S887Hoq9a605ypS@Z3"}
+
+16:20:19.591 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 511
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:20:16 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:20:19.596 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMyMTUsImV4cCI6MTc4MTUzMzUxNSwibmJmIjoxNzgxNTMzMjE1LCJqdGkiOiJOWlVHaUdJSTd0d1ZHdW9YIiwic3ViIjoiMDFrdjV0ZjJyNnMwNWhoY2E3bXJ3c3d5ZzIiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.P0vqM-ISzZGk_rCSua0n4i-GqGGFuhpGrAKELi_3BMk
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:20:19.727 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 130
+4 < 200
+4 < Date: Mon, 15 Jun 2026 14:20:16 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+16:20:19.759 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com/users/login
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 72
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"george.wyman@hotmail.com","password":"7YX4S887Hoq9a605ypS@Z3"}
+
+16:20:19.973 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 213
+5 < 200
+5 < Date: Mon, 15 Jun 2026 14:20:16 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Vary: Accept-Encoding
+5 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzMyMTYsImV4cCI6MTc4MTUzMzUxNiwibmJmIjoxNzgxNTMzMjE2LCJqdGkiOiJIUGt1VmN3YmV0SWpZTzBQIiwic3ViIjoiMDFrdjV0ZjJyNnMwNWhoY2E3bXJ3c3d5ZzIiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.F6JozsXJDoUnfjCkl8gMPk33HABIjWbBapg-b3YzO04","token_type":"bearer","expires_in":300}
+
+16:20:22.916 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:26:02.075 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:26:04.670 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:26:04.677 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781533564673
+16:26:04.694 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:26:07.808 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:26:09.352 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 276
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"IQCDZaf^t9gVFN8S@A1","email":"leopoldo.bradtke@hotmail.com"}
+
+16:26:10.198 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 841
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:26:06 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"leopoldo.bradtke@hotmail.com","id":"01kv5tsst44s3nkwqtphfmhndj","created_at":"2026-06-15 14:26:06","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:26:10.203 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:26:10.211 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 73
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"leopoldo.bradtke@hotmail.com","password":"IQCDZaf^t9gVFN8S@A1"}
+
+16:26:10.491 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 280
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:26:07 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM1NjcsImV4cCI6MTc4MTUzMzg2NywibmJmIjoxNzgxNTMzNTY3LCJqdGkiOiJNQjlDNVFQNFdhYlNYVTZGIiwic3ViIjoiMDFrdjV0c3N0NDRzM25rd3F0cGhmbWhuZGoiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.vwSY828iV23EofrDP1zDX9dlTdY3dhxdkuLy2jJVDzw","token_type":"bearer","expires_in":300}
+
+16:26:10.504 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM1NjcsImV4cCI6MTc4MTUzMzg2NywibmJmIjoxNzgxNTMzNTY3LCJqdGkiOiJNQjlDNVFQNFdhYlNYVTZGIiwic3ViIjoiMDFrdjV0c3N0NDRzM25rd3F0cGhmbWhuZGoiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.vwSY828iV23EofrDP1zDX9dlTdY3dhxdkuLy2jJVDzw
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 119
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"IQCDZaf^t9gVFN8S@A1","new_password":"7oAwN6v$&Ng@Z3","new_password_confirmation":"7oAwN6v$&Ng@Z3"}
+
+16:26:10.918 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 413
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:26:07 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:26:10.923 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM1NjcsImV4cCI6MTc4MTUzMzg2NywibmJmIjoxNzgxNTMzNTY3LCJqdGkiOiJNQjlDNVFQNFdhYlNYVTZGIiwic3ViIjoiMDFrdjV0c3N0NDRzM25rd3F0cGhmbWhuZGoiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.vwSY828iV23EofrDP1zDX9dlTdY3dhxdkuLy2jJVDzw
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:26:11.062 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 138
+4 < 200
+4 < Date: Mon, 15 Jun 2026 14:26:07 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+16:26:11.095 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com/users/login
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 68
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"leopoldo.bradtke@hotmail.com","password":"7oAwN6v$&Ng@Z3"}
+
+16:26:11.325 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 228
+5 < 200
+5 < Date: Mon, 15 Jun 2026 14:26:08 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Vary: Accept-Encoding
+5 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM1NjgsImV4cCI6MTc4MTUzMzg2OCwibmJmIjoxNzgxNTMzNTY4LCJqdGkiOiJDU1NJb3RKWHhrNnFMS1pOIiwic3ViIjoiMDFrdjV0c3N0NDRzM25rd3F0cGhmbWhuZGoiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.Bcdb3NvjDYp9FVS1wUkvm51OyXMNq6wMopbRBTCwm54","token_type":"bearer","expires_in":300}
+
+16:26:11.334 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+6 > GET https://api.practicesoftwaretesting.com/users/me
+6 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM1NjgsImV4cCI6MTc4MTUzMzg2OCwibmJmIjoxNzgxNTMzNTY4LCJqdGkiOiJDU1NJb3RKWHhrNnFMS1pOIiwic3ViIjoiMDFrdjV0c3N0NDRzM25rd3F0cGhmbWhuZGoiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.Bcdb3NvjDYp9FVS1wUkvm51OyXMNq6wMopbRBTCwm54
+6 > Host: api.practicesoftwaretesting.com
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+6 > Accept-Encoding: gzip,deflate
+
+
+16:26:11.454 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 120
+6 < 200
+6 < Date: Mon, 15 Jun 2026 14:26:08 GMT
+6 < Server: Apache/2.4.52 (Ubuntu)
+6 < Cache-Control: no-cache, private
+6 < Access-Control-Allow-Origin: *
+6 < Access-Control-Expose-Headers: Content-Disposition
+6 < Vary: Authorization,Accept-Encoding
+6 < Upgrade: h2
+6 < Connection: Upgrade, close
+6 < Content-Type: application/json
+{"id":"01kv5tsst44s3nkwqtphfmhndj","provider":null,"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"leopoldo.bradtke@hotmail.com","totp_enabled":false,"created_at":"2026-06-15 14:26:06","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:26:14.089 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:28:55.642 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:28:58.178 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:28:58.185 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781533738181
+16:28:58.205 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:29:02.058 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:29:03.524 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 276
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"!ZA%S5eZ4wA9P*Yn@A1","email":"kimiko.oberbrunner@gmail.com"}
+
+16:29:04.256 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 726
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:29:00 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"kimiko.oberbrunner@gmail.com","id":"01kv5tz3w7bmxax66eev7s26w8","created_at":"2026-06-15 14:29:00","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:29:04.262 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:29:04.268 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 73
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"kimiko.oberbrunner@gmail.com","password":"!ZA%S5eZ4wA9P*Yn@A1"}
+
+16:29:04.484 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 214
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:29:01 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM3NDEsImV4cCI6MTc4MTUzNDA0MSwibmJmIjoxNzgxNTMzNzQxLCJqdGkiOiJPY2ViMzRtVmgwS2FKZmM3Iiwic3ViIjoiMDFrdjV0ejN3N2JteGF4NjZlZXY3czI2dzgiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.Sq3X149_fdxj5i1RPOyixzNUvbJlmgDHtfWCklMZgwQ","token_type":"bearer","expires_in":300}
+
+16:29:04.496 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM3NDEsImV4cCI6MTc4MTUzNDA0MSwibmJmIjoxNzgxNTMzNzQxLCJqdGkiOiJPY2ViMzRtVmgwS2FKZmM3Iiwic3ViIjoiMDFrdjV0ejN3N2JteGF4NjZlZXY3czI2dzgiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.Sq3X149_fdxj5i1RPOyixzNUvbJlmgDHtfWCklMZgwQ
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 127
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"!ZA%S5eZ4wA9P*Yn@A1","new_password":"mPD#Iju9d$LHtVL@Z3","new_password_confirmation":"mPD#Iju9d$LHtVL@Z3"}
+
+16:29:04.945 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 448
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:29:01 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:29:04.951 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM3NDEsImV4cCI6MTc4MTUzNDA0MSwibmJmIjoxNzgxNTMzNzQxLCJqdGkiOiJPY2ViMzRtVmgwS2FKZmM3Iiwic3ViIjoiMDFrdjV0ejN3N2JteGF4NjZlZXY3czI2dzgiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.Sq3X149_fdxj5i1RPOyixzNUvbJlmgDHtfWCklMZgwQ
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:29:05.103 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 152
+4 < 200
+4 < Date: Mon, 15 Jun 2026 14:29:01 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+16:29:05.131 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com/users/login
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 72
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"kimiko.oberbrunner@gmail.com","password":"mPD#Iju9d$LHtVL@Z3"}
+
+16:29:05.445 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 311
+5 < 200
+5 < Date: Mon, 15 Jun 2026 14:29:02 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Vary: Accept-Encoding
+5 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM3NDIsImV4cCI6MTc4MTUzNDA0MiwibmJmIjoxNzgxNTMzNzQyLCJqdGkiOiJXMWs2cGlMNFZVaTU1aDBZIiwic3ViIjoiMDFrdjV0ejN3N2JteGF4NjZlZXY3czI2dzgiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.RWOKjsPptrM3pKtNdm3EUfUuKcZtp9GtMa7Cch8Ak-E","token_type":"bearer","expires_in":300}
+
+16:29:05.452 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+6 > GET https://api.practicesoftwaretesting.com/users/me
+6 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM3NDIsImV4cCI6MTc4MTUzNDA0MiwibmJmIjoxNzgxNTMzNzQyLCJqdGkiOiJXMWs2cGlMNFZVaTU1aDBZIiwic3ViIjoiMDFrdjV0ejN3N2JteGF4NjZlZXY3czI2dzgiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.RWOKjsPptrM3pKtNdm3EUfUuKcZtp9GtMa7Cch8Ak-E
+6 > Host: api.practicesoftwaretesting.com
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+6 > Accept-Encoding: gzip,deflate
+
+
+16:29:05.607 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 154
+6 < 200
+6 < Date: Mon, 15 Jun 2026 14:29:02 GMT
+6 < Server: Apache/2.4.52 (Ubuntu)
+6 < Cache-Control: no-cache, private
+6 < Access-Control-Allow-Origin: *
+6 < Access-Control-Expose-Headers: Content-Disposition
+6 < Vary: Authorization,Accept-Encoding
+6 < Upgrade: h2
+6 < Connection: Upgrade, close
+6 < Content-Type: application/json
+{"id":"01kv5tz3w7bmxax66eev7s26w8","provider":null,"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"kimiko.oberbrunner@gmail.com","totp_enabled":false,"created_at":"2026-06-15 14:29:00","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:29:05.609 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/brans/brand.feature:130
+Then match request_body.email = response.email
+syntax error, expected '==' for match
+classpath:examples/brans/brand.feature:130
+16:29:08.602 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+16:31:45.363 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags @scenario2
+16:31:48.148 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+16:31:48.156 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1781533908152
+16:31:48.178 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+16:31:53.074 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+16:31:54.662 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 269
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"3B@P!1#%%%!sP@A1","email":"jaime.renner@hotmail.com"}
+
+16:31:55.423 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 755
+1 < 201
+1 < Date: Mon, 15 Jun 2026 14:31:52 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"jaime.renner@hotmail.com","id":"01kv5v4b0z2vwcykxn50x6a5b0","created_at":"2026-06-15 14:31:52","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:31:55.429 [pool-1-thread-1] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+16:31:55.436 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 66
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"jaime.renner@hotmail.com","password":"3B@P!1#%%%!sP@A1"}
+
+16:31:55.692 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 254
+2 < 200
+2 < Date: Mon, 15 Jun 2026 14:31:52 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM5MTIsImV4cCI6MTc4MTUzNDIxMiwibmJmIjoxNzgxNTMzOTEyLCJqdGkiOiI3Vzl1eWRGTWlmVVpOcGdBIiwic3ViIjoiMDFrdjV2NGIwejJ2d2N5a3huNTB4NmE1YjAiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.xrBlptjxONLzPDRvHZKIPeaRmXyGxB13EEwcBE_IJ5Q","token_type":"bearer","expires_in":300}
+
+16:31:55.704 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM5MTIsImV4cCI6MTc4MTUzNDIxMiwibmJmIjoxNzgxNTMzOTEyLCJqdGkiOiI3Vzl1eWRGTWlmVVpOcGdBIiwic3ViIjoiMDFrdjV2NGIwejJ2d2N5a3huNTB4NmE1YjAiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.xrBlptjxONLzPDRvHZKIPeaRmXyGxB13EEwcBE_IJ5Q
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 118
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"3B@P!1#%%%!sP@A1","new_password":"KZk5VRqpP7qM@Z3","new_password_confirmation":"KZk5VRqpP7qM@Z3"}
+
+16:31:56.106 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 402
+3 < 200
+3 < Date: Mon, 15 Jun 2026 14:31:52 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+16:31:56.112 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM5MTIsImV4cCI6MTc4MTUzNDIxMiwibmJmIjoxNzgxNTMzOTEyLCJqdGkiOiI3Vzl1eWRGTWlmVVpOcGdBIiwic3ViIjoiMDFrdjV2NGIwejJ2d2N5a3huNTB4NmE1YjAiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.xrBlptjxONLzPDRvHZKIPeaRmXyGxB13EEwcBE_IJ5Q
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+16:31:56.249 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 137
+4 < 200
+4 < Date: Mon, 15 Jun 2026 14:31:52 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+16:31:56.277 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com/users/login
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 65
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"jaime.renner@hotmail.com","password":"KZk5VRqpP7qM@Z3"}
+
+16:31:56.499 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 221
+5 < 200
+5 < Date: Mon, 15 Jun 2026 14:31:53 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Vary: Accept-Encoding
+5 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM5MTMsImV4cCI6MTc4MTUzNDIxMywibmJmIjoxNzgxNTMzOTEzLCJqdGkiOiJvaXdwbk9rMzJKNXV0V2llIiwic3ViIjoiMDFrdjV2NGIwejJ2d2N5a3huNTB4NmE1YjAiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.K6LHppb_pQI9eWMqLqklZDOHplnaL2s1k8F2mtKGmSQ","token_type":"bearer","expires_in":300}
+
+16:31:56.507 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+6 > GET https://api.practicesoftwaretesting.com/users/me
+6 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODE1MzM5MTMsImV4cCI6MTc4MTUzNDIxMywibmJmIjoxNzgxNTMzOTEzLCJqdGkiOiJvaXdwbk9rMzJKNXV0V2llIiwic3ViIjoiMDFrdjV2NGIwejJ2d2N5a3huNTB4NmE1YjAiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.K6LHppb_pQI9eWMqLqklZDOHplnaL2s1k8F2mtKGmSQ
+6 > Host: api.practicesoftwaretesting.com
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+6 > Accept-Encoding: gzip,deflate
+
+
+16:31:56.609 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 101
+6 < 200
+6 < Date: Mon, 15 Jun 2026 14:31:53 GMT
+6 < Server: Apache/2.4.52 (Ubuntu)
+6 < Cache-Control: no-cache, private
+6 < Access-Control-Allow-Origin: *
+6 < Access-Control-Expose-Headers: Content-Disposition
+6 < Vary: Authorization,Accept-Encoding
+6 < Upgrade: h2
+6 < Connection: Upgrade, close
+6 < Content-Type: application/json
+{"id":"01kv5v4b0z2vwcykxn50x6a5b0","provider":null,"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"jaime.renner@hotmail.com","totp_enabled":false,"created_at":"2026-06-15 14:31:52","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+16:31:59.066 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
