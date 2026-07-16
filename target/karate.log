@@ -1563,3 +1563,359 @@ classpath:examples/brans/brand.feature:130
 {"id":"01kv5v4b0z2vwcykxn50x6a5b0","provider":null,"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"jaime.renner@hotmail.com","totp_enabled":false,"created_at":"2026-06-15 14:31:52","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
 
 16:31:59.066 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+15:57:16.796 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+15:57:16.831 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1784210236827
+15:57:16.860 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+15:57:21.094 [pool-1-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
+15:57:21.265 [pool-1-thread-5] INFO  com.intuit.karate - karate.env system property was: null 
+15:57:21.276 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+15:57:21.286 [pool-1-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+15:57:21.295 [pool-1-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+15:57:23.010 [pool-1-thread-4] DEBUG com.intuit.karate - request:
+1 > GET https://api.restful-api.dev/objects/1
+1 > Host: api.restful-api.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+
+
+15:57:23.010 [pool-1-thread-3] DEBUG com.intuit.karate - request:
+1 > GET https://api.restful-api.dev/objects
+1 > Host: api.restful-api.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+
+
+15:57:23.012 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/users/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 269
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"first_name":"John","last_name":"Doe","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"},"phone":"0987654321","dob":"1970-01-01","password":"oyBa8p*SB^q$rO4@A1","email":"renda.littel@yahoo.com"}
+
+15:57:23.012 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://api.practicesoftwaretesting.com/brands
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 45
+1 > Host: api.practicesoftwaretesting.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Rasheeda Armstrong","slug":"Lesley"}
+
+15:57:23.014 [pool-1-thread-5] DEBUG com.intuit.karate - request:
+1 > POST https://api.restful-api.dev/objects
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 129
+1 > Host: api.restful-api.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+1 > Accept-Encoding: gzip,deflate
+{"id":"7","name":"Apple MacBook Pro 16","data":{"year":2019,"price":1849.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB"}}
+
+15:57:23.770 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 751
+1 < 201
+1 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"name":"Rasheeda Armstrong","slug":"Lesley","id":"01kxnkfge0dvhkpfsf6as6ec9r"}
+
+15:57:23.895 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > PUT https://api.practicesoftwaretesting.com/brands/01kxnkfge0dvhkpfsf6as6ec9r
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 44
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"name":"Rasheeda Armstrong","slug":"Jesus"}
+
+15:57:23.919 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 905
+1 < 201
+1 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+1 < Server: Apache/2.4.52 (Ubuntu)
+1 < Cache-Control: no-cache, private
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Expose-Headers: Content-Disposition
+1 < Upgrade: h2
+1 < Connection: Upgrade, close
+1 < Transfer-Encoding: chunked
+1 < Content-Type: application/json
+{"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"renda.littel@yahoo.com","id":"01kxnkfgkgnwaz982crrye8ys4","created_at":"2026-07-16 13:57:24","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+15:57:23.923 [pool-1-thread-2] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'request_body' with new value: {
+"email": "#(request_body.email)",
+"password": "#(request_body.password)"
+}
+15:57:23.930 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+2 > POST https://api.practicesoftwaretesting.com/users/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 66
+2 > Host: api.practicesoftwaretesting.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+{"email":"renda.littel@yahoo.com","password":"oyBa8p*SB^q$rO4@A1"}
+
+15:57:23.936 [pool-1-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 926
+1 < 200
+1 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+1 < Content-Type: application/json;charset=UTF-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Server: cloudflare
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Vary: Origin
+1 < Vary: Access-Control-Request-Method
+1 < Vary: Access-Control-Request-Headers
+1 < X-Content-Type-Options: nosniff
+1 < X-Xss-Protection: 1; mode=block
+1 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+1 < Pragma: no-cache
+1 < Expires: 0
+1 < X-Frame-Options: DENY
+1 < Cf-Cache-Status: DYNAMIC
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=KF6H%2BJOVypbdF6J8Tw730fauSgaYWcdsR1Fn%2FFYzTkf0UdcsNas4TO57NBLkQU2lAj6r2sb8LotbE291vu7yokQqndb5yqr6ANpuIR5yuprxZt4Cako1X%2B5CRQxEUlKVb7ltuuv8"}]}
+1 < CF-RAY: a1c184090cdc4562-CDG
+1 < alt-svc: h3=":443"; ma=86400
+{"id":"1","name":"Google Pixel 6 Pro","data":{"color":"Cloudy White","capacity":"128 GB"}}
+
+15:57:23.963 [pool-1-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 951
+1 < 200
+1 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+1 < Content-Type: application/json;charset=UTF-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Server: cloudflare
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Vary: Origin
+1 < Vary: Access-Control-Request-Method
+1 < Vary: Access-Control-Request-Headers
+1 < X-Content-Type-Options: nosniff
+1 < X-Xss-Protection: 1; mode=block
+1 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+1 < Pragma: no-cache
+1 < Expires: 0
+1 < X-Frame-Options: DENY
+1 < Cf-Cache-Status: DYNAMIC
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=I8PspY5P105l1aCbttf%2FEjQCbU5x3KwXfCBFXmzcmuaE4kOyPvS3kGGCaripCEuEfaF4ZtPO%2BXIqIfwIaaubUqjCrBX7jTSyu9tgthtiRO7ohSmDB19fSYtB2fRoLYU06kshdm7R"}]}
+1 < CF-RAY: a1c184090b08494a-CDG
+1 < alt-svc: h3=":443"; ma=86400
+[{"id":"1","name":"Google Pixel 6 Pro","data":{"color":"Cloudy White","capacity":"128 GB"}},{"id":"2","name":"Apple iPhone 12 Mini, 256GB, Blue","data":null},{"id":"3","name":"Apple iPhone 12 Pro Max","data":{"color":"Cloudy White","capacity GB":512}},{"id":"4","name":"Apple iPhone 11, 64GB","data":{"price":389.99,"color":"Purple"}},{"id":"5","name":"Samsung Galaxy Z Fold2","data":{"price":689.99,"color":"Brown"}},{"id":"6","name":"Apple AirPods","data":{"generation":"3rd","price":120}},{"id":"7","name":"Apple MacBook Pro 16","data":{"year":2019,"price":1849.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB"}},{"id":"8","name":"Apple Watch Series 8","data":{"Strap Colour":"Elderberry","Case Size":"41mm"}},{"id":"9","name":"Beats Studio3 Wireless","data":{"Color":"Red","Description":"High-performance wireless noise cancelling headphones"}},{"id":"10","name":"Apple iPad Mini 5th Gen","data":{"Capacity":"64 GB","Screen size":7.9}},{"id":"11","name":"Apple iPad Mini 5th Gen","data":{"Capacity":"254 GB","Screen size":7.9}},{"id":"12","name":"Apple iPad Air","data":{"Generation":"4th","Price":"419.99","Capacity":"64 GB"}},{"id":"13","name":"Apple iPad Air","data":{"Generation":"4th","Price":"519.99","Capacity":"256 GB"}}]
+
+15:57:24.049 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 153
+2 < 200
+2 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"success":true}
+
+15:57:24.086 [pool-1-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 1071
+1 < 200
+1 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+1 < Content-Type: application/json;charset=UTF-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Server: cloudflare
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Vary: Origin
+1 < Vary: Access-Control-Request-Method
+1 < Vary: Access-Control-Request-Headers
+1 < X-Content-Type-Options: nosniff
+1 < X-Xss-Protection: 1; mode=block
+1 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+1 < Pragma: no-cache
+1 < Expires: 0
+1 < X-Frame-Options: DENY
+1 < Cf-Cache-Status: DYNAMIC
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6AOwx8YQ7PZpLkMCrd%2Bk88HJR7kxxi7YNNhqXiKAPGT%2Bt3yZwjtR32VQaUvOEIogXb3W6e0OR3WHQ0uLWkA31mM94JzubWV8YnnN2MFQKRa8yxRJ%2FrIwkAVEoBgorXYdIEV%2BeLDE"}]}
+1 < CF-RAY: a1c184094b15d141-CDG
+1 < alt-svc: h3=":443"; ma=86400
+{"id":"ff8081819d82fab6019f6b37c2326fac","name":"Apple MacBook Pro 16","createdAt":1784210244146,"data":{"year":2019,"price":1849.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB"}}
+
+15:57:24.096 [pool-1-thread-5] DEBUG com.intuit.karate - request:
+2 > GET https://api.restful-api.dev/objects/ff8081819d82fab6019f6b37c2326fac
+2 > Host: api.restful-api.dev
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+2 > Accept-Encoding: gzip,deflate
+
+
+15:57:24.128 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 197
+2 < 200
+2 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+2 < Server: Apache/2.4.52 (Ubuntu)
+2 < Cache-Control: no-cache, private
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Expose-Headers: Content-Disposition
+2 < Upgrade: h2
+2 < Connection: Upgrade, close
+2 < Vary: Accept-Encoding
+2 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODQyMTAyNDQsImV4cCI6MTc4NDIxMDU0NCwibmJmIjoxNzg0MjEwMjQ0LCJqdGkiOiJBalRYSXpnYTJQZGR6a1dzIiwic3ViIjoiMDFreG5rZmdrZ253YXo5ODJjcnJ5ZTh5czQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.58B_03vyRM8HDSSBPQjLfKkcLK1SGo_pS-fo86wJpNQ","token_type":"bearer","expires_in":300}
+
+15:57:24.139 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+3 > POST https://api.practicesoftwaretesting.com/users/change-password
+3 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODQyMTAyNDQsImV4cCI6MTc4NDIxMDU0NCwibmJmIjoxNzg0MjEwMjQ0LCJqdGkiOiJBalRYSXpnYTJQZGR6a1dzIiwic3ViIjoiMDFreG5rZmdrZ253YXo5ODJjcnJ5ZTh5czQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.58B_03vyRM8HDSSBPQjLfKkcLK1SGo_pS-fo86wJpNQ
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 122
+3 > Host: api.practicesoftwaretesting.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"current_password":"oyBa8p*SB^q$rO4@A1","new_password":"0z&MypU@Z&2!t@Z3","new_password_confirmation":"0z&MypU@Z&2!t@Z3"}
+
+15:57:24.378 [pool-1-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 281
+2 < 200
+2 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+2 < Content-Type: application/json;charset=UTF-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Server: cloudflare
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Vary: Origin
+2 < Vary: Access-Control-Request-Method
+2 < Vary: Access-Control-Request-Headers
+2 < X-Content-Type-Options: nosniff
+2 < X-Xss-Protection: 1; mode=block
+2 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+2 < Pragma: no-cache
+2 < Expires: 0
+2 < X-Frame-Options: DENY
+2 < Cf-Cache-Status: DYNAMIC
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JfQQGS0zJsu5k0s0QzdxteQ6QF%2B9OuYBAea%2FahIk%2BNNVZ828ggrwbEfpFojHKT7EWjPpYKsUbRXPEQqJu1ntqXn3CgHoaQKRCdaBs7XKZ7Za9IiP3Bo9mdRWbZtzb%2Fabewirho83"}]}
+2 < CF-RAY: a1c1840bd9b90277-CDG
+2 < alt-svc: h3=":443"; ma=86400
+{"id":"ff8081819d82fab6019f6b37c2326fac","name":"Apple MacBook Pro 16","data":{"year":2019,"price":1849.99,"CPU model":"Intel Core i9","Hard disk size":"1 TB"}}
+
+15:57:24.385 [pool-1-thread-5] DEBUG com.intuit.karate - request:
+3 > PUT https://api.restful-api.dev/objects/ff8081819d82fab6019f6b37c2326fac
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 134
+3 > Host: api.restful-api.dev
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Apple MacBook Pro 16","data":{"year":2015,"price":3000,"CPU model":"Intel Core i9","Hard disk size":"1 TB","color":"silver"}}
+
+15:57:24.516 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 376
+3 < 200
+3 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+3 < Server: Apache/2.4.52 (Ubuntu)
+3 < Cache-Control: no-cache, private
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Expose-Headers: Content-Disposition
+3 < Vary: Authorization,Accept-Encoding
+3 < Upgrade: h2
+3 < Connection: Upgrade, close
+3 < Content-Type: application/json
+{"success":true}
+
+15:57:24.523 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+4 > GET https://api.practicesoftwaretesting.com/users/logout
+4 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODQyMTAyNDQsImV4cCI6MTc4NDIxMDU0NCwibmJmIjoxNzg0MjEwMjQ0LCJqdGkiOiJBalRYSXpnYTJQZGR6a1dzIiwic3ViIjoiMDFreG5rZmdrZ253YXo5ODJjcnJ5ZTh5czQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.58B_03vyRM8HDSSBPQjLfKkcLK1SGo_pS-fo86wJpNQ
+4 > Host: api.practicesoftwaretesting.com
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+4 > Accept-Encoding: gzip,deflate
+
+
+15:57:24.628 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 104
+4 < 200
+4 < Date: Thu, 16 Jul 2026 13:57:24 GMT
+4 < Server: Apache/2.4.52 (Ubuntu)
+4 < Cache-Control: no-cache, private
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Expose-Headers: Content-Disposition
+4 < Vary: Authorization,Accept-Encoding
+4 < Upgrade: h2
+4 < Connection: Upgrade, close
+4 < Content-Type: application/json
+{"message":"Successfully logged out"}
+
+15:57:24.635 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+5 > POST https://api.practicesoftwaretesting.com/users/login
+5 > Content-Type: application/json; charset=UTF-8
+5 > Content-Length: 64
+5 > Host: api.practicesoftwaretesting.com
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+5 > Accept-Encoding: gzip,deflate
+{"email":"renda.littel@yahoo.com","password":"0z&MypU@Z&2!t@Z3"}
+
+15:57:24.809 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 173
+5 < 200
+5 < Date: Thu, 16 Jul 2026 13:57:25 GMT
+5 < Server: Apache/2.4.52 (Ubuntu)
+5 < Cache-Control: no-cache, private
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Expose-Headers: Content-Disposition
+5 < Upgrade: h2
+5 < Connection: Upgrade, close
+5 < Vary: Accept-Encoding
+5 < Content-Type: application/json
+{"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODQyMTAyNDUsImV4cCI6MTc4NDIxMDU0NSwibmJmIjoxNzg0MjEwMjQ1LCJqdGkiOiI4ekg2OVFkNUl3bkhETVEwIiwic3ViIjoiMDFreG5rZmdrZ253YXo5ODJjcnJ5ZTh5czQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.32UDdPFqGCJk5DQzhxSDhY5qWsCID4Bg0NrTF148aAo","token_type":"bearer","expires_in":300}
+
+15:57:24.818 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+6 > GET https://api.practicesoftwaretesting.com/users/me
+6 > Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3ODQyMTAyNDUsImV4cCI6MTc4NDIxMDU0NSwibmJmIjoxNzg0MjEwMjQ1LCJqdGkiOiI4ekg2OVFkNUl3bkhETVEwIiwic3ViIjoiMDFreG5rZmdrZ253YXo5ODJjcnJ5ZTh5czQiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.32UDdPFqGCJk5DQzhxSDhY5qWsCID4Bg0NrTF148aAo
+6 > Host: api.practicesoftwaretesting.com
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.19)
+6 > Accept-Encoding: gzip,deflate
+
+
+15:57:24.827 [pool-1-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 441
+3 < 200
+3 < Date: Thu, 16 Jul 2026 13:57:25 GMT
+3 < Content-Type: application/json;charset=UTF-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Server: cloudflare
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Vary: Origin
+3 < Vary: Access-Control-Request-Method
+3 < Vary: Access-Control-Request-Headers
+3 < X-Content-Type-Options: nosniff
+3 < X-Xss-Protection: 1; mode=block
+3 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+3 < Pragma: no-cache
+3 < Expires: 0
+3 < X-Frame-Options: DENY
+3 < Cf-Cache-Status: DYNAMIC
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WP05GSrPYh8a78j%2FejP7gWTgxBbdATKLVMuzRsjxbehQjENlzuUMqBXkJRIS2%2BJePqPypTCpQAWtFKr9%2BQ6GMoGm%2FXP%2B340U%2Fx6fxtoAcXfR9zzzzpnENOhjm%2B7OIcWYjwmIM9Ss"}]}
+3 < CF-RAY: a1c1840d9a9f49ca-CDG
+3 < alt-svc: h3=":443"; ma=86400
+{"id":"ff8081819d82fab6019f6b37c2326fac","name":"Apple MacBook Pro 16","updatedAt":1784210244836,"data":{"year":2015,"price":3000,"CPU model":"Intel Core i9","Hard disk size":"1 TB","color":"silver"}}
+
+15:57:24.953 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 135
+6 < 200
+6 < Date: Thu, 16 Jul 2026 13:57:25 GMT
+6 < Server: Apache/2.4.52 (Ubuntu)
+6 < Cache-Control: no-cache, private
+6 < Access-Control-Allow-Origin: *
+6 < Access-Control-Expose-Headers: Content-Disposition
+6 < Vary: Authorization,Accept-Encoding
+6 < Upgrade: h2
+6 < Connection: Upgrade, close
+6 < Content-Type: application/json
+{"id":"01kxnkfgkgnwaz982crrye8ys4","provider":null,"first_name":"John","last_name":"Doe","phone":"0987654321","dob":"1970-01-01","email":"renda.littel@yahoo.com","totp_enabled":false,"created_at":"2026-07-16 13:57:24","address":{"street":"Street 1","house_number":"12","city":"City","state":"State","country":"Country","postal_code":"1234AA"}}
+
+15:57:28.879 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/brans/brand.feature
+15:57:29.490 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 2 (0 remaining) classpath:examples/tests/tests.feature
